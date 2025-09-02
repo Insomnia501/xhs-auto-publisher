@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+xhs-cookies.json
+xhs-cookies-persistent.json
+.DS_Store
+*.tsbuildinfo
+config.ts
+config.js
+user-config.ts
+user-config.js
+*.png
